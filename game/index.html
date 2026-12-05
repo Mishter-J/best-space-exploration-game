@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Far Lantern Survey</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="shell">
+  <header id="topbar">
+    <div>
+      <h1 id="game-title">Far Lantern Survey</h1>
+      <p id="mission-line">Chart the quiet rim, gather five samples, and bring the little ship home.</p>
+    </div>
+    <section id="resource-strip" aria-label="Ship resources">
+      <div class="resource"><span>Fuel</span><strong id="fuel-value">100</strong><div class="meter"><i id="fuel-meter"></i></div></div>
+      <div class="resource"><span>Hull</span><strong id="hull-value">100</strong><div class="meter"><i id="hull-meter"></i></div></div>
+      <div class="resource"><span>Samples</span><strong id="sample-value">0 / 5</strong></div>
+      <div class="resource"><span>Sol time</span><strong id="time-value">180</strong></div>
+    </section>
+  </header>
+  <section id="play-area">
+    <aside id="route-panel">
+      <h2>Route decision</h2>
+      <p id="route-advice">Click a planet to lay a course. Drifting is free; burning fuel is fast.</p>
+      <div id="site-list"></div>
+      <button id="start-button" type="button">Launch survey</button>
+      <button id="scan-button" type="button">Scan pulse</button>
+      <button id="collect-button" type="button">Land / collect</button>
+    </aside>
+    <div id="canvas-wrap">
+      <canvas id="space-canvas" width="960" height="600" aria-label="Star map with ship and planets"></canvas>
+      <div id="banner">Press Launch survey, then click a world.</div>
+    </div>
+    <aside id="log-panel">
+      <h2>Discovery log</h2>
+      <ol id="discovery-log"></ol>
+      <h2>Controls</h2>
+      <p>WASD / arrows: thrust &nbsp;•&nbsp; Mouse: set course<br>Space: scan &nbsp;•&nbsp; E: land / collect<br>Shift: boost &nbsp;•&nbsp; P: pause</p>
+    </aside>
+  </section>
+</main>
+<script type="module" src="src/game-main.js"></script>
+</body>
+</html>
